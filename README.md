@@ -1,4 +1,11 @@
 # lms-hackaton
+& Team details 
+& Team name: Hacknova
+& Team members details:
+& B N Sai Sumana Sri
+& Shaik Thanzil
+& Petlu Vamsi
+& R Sunil kumar
 * The hackathon project focuses on creating a **Learning Management System (LMS)**.
 * **Teachers** can create courses, upload assignments, and grade student submissions.
 * **Students** can enroll in courses, submit assignments, and view their grades and feedback.
